@@ -1,47 +1,93 @@
-# 🌊 AquaSense DZ — Guide d'installation complet
+# 🌊 AquaSense DZ
 
-## Prérequis
+> **Smart Water & Urban Issue Reporting Platform for Algerian Municipalities**
 
-- PHP 8.0+ avec extensions : `pdo`, `pdo_mysql`, `mbstring`, `fileinfo`
-- MySQL 8.0+ ou MariaDB 10.6+
-- Apache 2.4+ avec `mod_rewrite` activé (ou Nginx)
-- XAMPP / WAMP / Laragon (développement local)
+AquaSense DZ is a multilingual civic web platform that empowers citizens to report water and urban infrastructure problems directly to their municipality. Agents, directors, analysts, and admins each have dedicated dashboards to manage, track, and resolve issues efficiently.
 
 ---
 
-## 🚀 Installation en 5 étapes
+## ✨ Features
 
-### Étape 1 — Copier les fichiers
+- 📢 **Citizen Reporting** — Submit water/urban complaints with photo evidence and neighborhood selection
+- 🔔 **Real-Time Notifications** — Citizens receive status updates as their reports are processed
+- 📊 **Analytics Dashboard** — Directors and analysts access charts, trends, and sustainability data
+- 👥 **Role-Based Access** — 5 distinct roles: Citizen, Agent, Director, Admin, Analyst
+- 🌍 **Multilingual** — Full support for Arabic (RTL), French, and English
+- 🔐 **OTP Authentication** — Citizens log in via phone number + one-time password
+- 📁 **Photo Uploads** — Citizens can attach images to their reports
+- 💡 **Suggestions System** — Citizens can submit improvement suggestions
 
-Copiez tout le dossier `aquasense/` dans votre répertoire web :
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Backend | PHP 8.0+ |
+| Database | MySQL 8.0+ / MariaDB 10.6+ |
+| Frontend | Vanilla JS, HTML5, CSS3 |
+| Charts | Chart.js |
+| Icons | RemixIcon |
+| Fonts | Google Fonts (Poppins, Cairo) |
+| Server | Apache 2.4+ with mod_rewrite |
+
+---
+
+## 📁 Project Structure
 
 ```
-XAMPP   → C:/xampp/htdocs/aquasense/
-WAMP    → C:/wamp64/www/aquasense/
-Linux   → /var/www/html/aquasense/
+aquasense/
+├── index.php                   ← Main application (UI + routing logic)
+├── database.sql                ← Database schema + seed data
+├── .htaccess                   ← Apache URL rewrite rules
+├── includes/
+│   ├── config.php              ← DB config, session helpers, constants
+│   └── translations.php        ← AR / FR / EN translation strings
+├── api/
+│   └── index.php               ← AJAX API (all backend actions)
+└── uploads/
+    └── reports/                ← Citizen-uploaded report photos
 ```
 
-### Étape 2 — Créer la base de données
+---
 
-1. Ouvrez **phpMyAdmin** → `http://localhost/phpmyadmin`
-2. Cliquez sur **"Nouvelle base de données"**
-3. Nom : `aquasense_dz` — Interclassement : `utf8mb4_unicode_ci`
-4. Cliquez **Créer**
-5. Sélectionnez la base `aquasense_dz`
-6. Onglet **SQL** → Collez le contenu du fichier `database.sql` → Exécutez
+## 🚀 Installation
 
-### Étape 3 — Configurer la connexion
+### Prerequisites
 
-Ouvrez `includes/config.php` et modifiez :
+- PHP 8.0+ with extensions: `pdo`, `pdo_mysql`, `mbstring`, `fileinfo`
+- MySQL 8.0+ or MariaDB 10.6+
+- Apache 2.4+ with `mod_rewrite` enabled
+- XAMPP / WAMP / Laragon (for local development)
+
+### Steps
+
+**1. Copy the project files**
+
+```
+XAMPP  →  C:/xampp/htdocs/aquasense/
+WAMP   →  C:/wamp64/www/aquasense/
+Linux  →  /var/www/html/aquasense/
+```
+
+**2. Create the database**
+
+- Open phpMyAdmin → `http://localhost/phpmyadmin`
+- Create a new database named `aquasense_dz` with collation `utf8mb4_unicode_ci`
+- Import `database.sql` via the SQL tab
+
+**3. Configure the connection**
+
+Edit `includes/config.php`:
 
 ```php
-define('DB_HOST', 'localhost');      // Votre hôte MySQL
-define('DB_NAME', 'aquasense_dz');   // Nom de la base
-define('DB_USER', 'root');           // Votre utilisateur MySQL
-define('DB_PASS', '');               // Votre mot de passe MySQL
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'aquasense_dz');
+define('DB_USER', 'root');
+define('DB_PASS', '');
 ```
 
-### Étape 4 — Créer le dossier uploads
+**4. Create the uploads folder**
 
 ```bash
 mkdir -p uploads/reports
@@ -49,134 +95,68 @@ chmod 755 uploads/
 chmod 755 uploads/reports/
 ```
 
-Sur Windows avec XAMPP, créez manuellement le dossier :
+On Windows with XAMPP, manually create:
 `C:/xampp/htdocs/aquasense/uploads/reports/`
 
-### Étape 5 — Accéder à l'application
-
-Ouvrez votre navigateur : `http://localhost/aquasense/`
-
----
-
-## 🔑 Comptes par défaut
-
-| Rôle | Email | Mot de passe |
-|------|-------|--------------|
-| Admin | `Aquaasensedz@gmail.com` | `password` |
-| Directeur | `directeur@commune.dz` | `password` |
-| Agent | `i.mechoucha@commune.dz` | `password` |
-| Analyste | `s.hamdi@commune.dz` | `password` |
-| Citoyen | Téléphone: `0555000000` | OTP affiché en mode demo |
-
-> ⚠️ **Changez tous les mots de passe en production !**
-
-Pour changer un mot de passe admin dans MySQL :
-```sql
-UPDATE users SET password_hash = '$2y$12$VOTRE_HASH' WHERE email = 'Aquaasensedz@gmail.com';
-```
-
-Générer un hash PHP :
-```php
-<?php echo password_hash('VotreNouveauMotDePasse', PASSWORD_BCRYPT, ['cost'=>12]); ?>
-```
-
----
-
-## 🌍 Langues supportées
-
-L'application supporte **3 langues** :
-- 🇩🇿 **Arabe** (العربية) — avec direction RTL
-- 🇫🇷 **Français** — direction LTR
-- 🇬🇧 **Anglais** — direction LTR
-
-La langue est sélectionnable via les boutons `ع | FR | EN` dans le header.
-Elle est sauvegardée en session PHP et cookie (30 jours).
-
----
-
-## 📁 Structure des fichiers
+**5. Open the app**
 
 ```
-aquasense/
-├── index.php               ← Application principale (frontend + logique)
-├── database.sql            ← Schéma + données de démarrage
-├── .htaccess               ← Configuration Apache
-├── README.md               ← Ce fichier
-├── includes/
-│   ├── config.php          ← Configuration DB + helpers PHP
-│   └── translations.php    ← Traductions AR/FR/EN (PHP)
-├── api/
-│   └── index.php           ← API AJAX (toutes les actions)
-└── uploads/
-    └── reports/            ← Photos uploadées par les citoyens
+http://localhost/aquasense/
 ```
 
----
-
-## 🔒 Rôles utilisateurs
-
-| Rôle | Accès |
-|------|-------|
-| **Citoyen** | Envoyer blaghats, suivre, recevoir notifications, suggestions |
-| **Agent** | Voir tous les blaghats, mettre à jour statuts, envoyer notifications |
-| **Directeur** | Tableau de bord avancé, analyses, graphiques, durabilité |
-| **Admin** | Gestion du personnel (ajout/suppression/activation) |
-| **Analyste** | Données qualité eau, analyses intelligentes, prévisions |
 
 ---
 
-## 📧 Informations de contact réelles
+## 🔒 User Roles
 
-- **Email :** Aquaasensedz@gmail.com
-
-
-Ces informations apparaissent dans :
-- La section Contact de la page d'accueil
-- Les emails envoyés via le formulaire de contact
-- Le footer
-
----
-
-## 🚨 Mode Production
-
-1. **Supprimez la ligne OTP demo** dans `api/index.php` :
-   ```php
-   // SUPPRIMER cette ligne en production :
-   'otp_demo' => $otp,
-   ```
-
-2. **Intégrez un vrai SMS** (Twilio, Vonage, etc.) :
-   ```php
-   // Remplacez le commentaire par votre API SMS
-   $client->messages->create($phone, ['from'=>'AquaSense','body'=>"Code: $otp"]);
-   ```
-
-3. **Activez HTTPS** et mettez à jour `.htaccess`
-
-4. **Changez tous les mots de passe** des comptes par défaut
-
-5. **Configurez les emails** : vérifiez que `mail()` fonctionne ou utilisez SMTP (PHPMailer)
+| Role | Capabilities |
+|---|---|
+| **Citizen** | Submit reports, track status, receive notifications, send suggestions |
+| **Agent** | View all reports, update statuses, send notifications |
+| **Director** | Advanced dashboard, analytics, charts, sustainability data |
+| **Admin** | Manage staff (add / remove / activate accounts) |
+| **Analyst** | Water quality data, smart analysis, forecasting |
 
 ---
 
-## 🐛 Dépannage fréquent
+## 🌍 Language Support
 
-**Erreur connexion DB :**
-- Vérifiez que MySQL est démarré dans XAMPP
-- Vérifiez les identifiants dans `config.php`
+The app supports **3 languages** selectable via the `ع | FR | EN` buttons in the header:
 
-**Page blanche :**
-- Activez `display_errors` dans PHP temporairement
-- Consultez `error_log` d'Apache
+- 🇩🇿 **Arabic** (العربية) — RTL layout
+- 🇫🇷 **French** — LTR layout
+- 🇬🇧 **English** — LTR layout
 
-**Uploads ne fonctionnent pas :**
-- Vérifiez les permissions du dossier `uploads/`
-- Vérifiez `upload_max_filesize` dans `php.ini`
-
-**mod_rewrite non trouvé :**
-- Activez `mod_rewrite` dans Apache : `a2enmod rewrite`
-- Dans XAMPP : décommentez `LoadModule rewrite_module` dans `httpd.conf`
+Language preference is saved in PHP session and a 30-day cookie.
 
 ---
 
-© 2026 AquaSense DZ — Aquaasensedz@gmail.com 
+## 🚨 Production Checklist
+
+- [ ] Remove OTP demo line from `api/index.php`
+- [ ] Integrate a real SMS provider (Twilio, Vonage, etc.)
+- [ ] Enable HTTPS and update `.htaccess`
+- [ ] Change all default account passwords
+- [ ] Configure email (verify `mail()` or use SMTP via PHPMailer)
+
+---
+
+## 🐛 Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| DB connection error | Check MySQL is running; verify credentials in `config.php` |
+| Blank page | Enable `display_errors` in PHP; check Apache `error_log` |
+| Uploads not working | Check `uploads/` folder permissions; check `upload_max_filesize` in `php.ini` |
+| mod_rewrite not found | Run `a2enmod rewrite`; in XAMPP uncomment `LoadModule rewrite_module` in `httpd.conf` |
+
+---
+## 👩‍💻 Author
+
+**Tesnim Guedim**
+🎓 University of Biskra, Algeria
+🐙 GitHub: [TesnimGuedim](https://github.com/TesnimGuedim)
+
+## 📄 License
+
+This project was developed as an academic project. All rights reserved © 2026 AquaSense DZ.
