@@ -128,7 +128,7 @@ aquasense/
 ## 📧 Informations de contact réelles
 
 - **Email :** Aquaasensedz@gmail.com
-- **Téléphone :** 0664584611
+
 
 Ces informations apparaissent dans :
 - La section Contact de la page d'accueil
@@ -179,4 +179,4 @@ Ces informations apparaissent dans :
 
 ---
 
-© 2026 AquaSense DZ — Aquaasensedz@gmail.com — 0664584611
+© 2026 AquaSense DZ — Aquaasensedz@gmail.com 
