@@ -1,0 +1,24 @@
+Options -Indexes
+Options +FollowSymLinks
+
+# Allow access
+Order Allow,Deny
+Allow from all
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /aquasense/
+
+    # Block direct access to includes/
+    RewriteRule ^includes/ - [F,L]
+
+    # Redirect all non-file/dir requests to index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+<IfModule mod_php.c>
+    php_value upload_max_filesize 10M
+    php_value post_max_size 12M
+</IfModule>

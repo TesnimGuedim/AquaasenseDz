@@ -1,0 +1,172 @@
+<?php
+// ============================================================
+// AquaSense DZ — Translations (AR / FR / EN)
+// ============================================================
+
+return [
+
+    // -------- GENERAL --------
+    'app_name'          => ['ar'=>'AquaSense DZ','fr'=>'AquaSense DZ','en'=>'AquaSense DZ'],
+    'tagline'           => ['ar'=>'المنصة الوطنية للموارد المائية','fr'=>'Plateforme nationale des ressources en eau','en'=>'National Water Resources Platform'],
+    'tagline_sub'       => ['ar'=>'تحليل • كشف • حل','fr'=>'Analyser • Détecter • Résoudre','en'=>'Analyse • Detect • Solve'],
+
+    // -------- NAV --------
+    'nav_home'          => ['ar'=>'الرئيسية','fr'=>'Accueil','en'=>'Home'],
+    'nav_how'           => ['ar'=>'كيف يعمل','fr'=>'Comment ça marche','en'=>'How It Works'],
+    'nav_services'      => ['ar'=>'الخدمات','fr'=>'Services','en'=>'Services'],
+    'nav_about'         => ['ar'=>'حول المنصة','fr'=>'À propos','en'=>'About'],
+    'nav_contact'       => ['ar'=>'تواصل معنا','fr'=>'Contact','en'=>'Contact'],
+    'btn_login'         => ['ar'=>'تسجيل الدخول','fr'=>'Connexion','en'=>'Login'],
+    'btn_logout'        => ['ar'=>'خروج','fr'=>'Déconnexion','en'=>'Logout'],
+    'btn_register'      => ['ar'=>'إنشاء حساب','fr'=>'Créer un compte','en'=>'Register'],
+
+    // -------- HERO --------
+    'hero_badge'        => ['ar'=>'الحل الرقمي للمياه في الجزائر','fr'=>'La solution numérique de l\'eau en Algérie','en'=>'Algeria\'s Digital Water Solution'],
+    'hero_title_1'      => ['ar'=>'أبلغ عن مشاكل','fr'=>'Signalez les problèmes','en'=>'Report Water'],
+    'hero_title_2'      => ['ar'=>'المياه بسهولة','fr'=>'d\'eau facilement','en'=>'Problems Easily'],
+    'hero_desc'         => ['ar'=>'منصة موحدة لإدارة شكاوى المياه والصرف الصحي في البلدية. تابع بلاغاتك، واستقبل الإشعارات، وساهم في بناء مجتمع مستدام.','fr'=>'Plateforme unifiée pour gérer les plaintes d\'eau et d\'assainissement dans la commune. Suivez vos signalements, recevez des notifications et contribuez à une communauté durable.','en'=>'A unified platform for managing water and sanitation complaints in the municipality. Track your reports, receive notifications, and contribute to a sustainable community.'],
+    'hero_cta_1'        => ['ar'=>'أرسل بلاغاً الآن','fr'=>'Signaler maintenant','en'=>'Report Now'],
+    'hero_cta_2'        => ['ar'=>'اعرف أكثر','fr'=>'En savoir plus','en'=>'Learn More'],
+
+    // -------- QUICK ACTIONS --------
+    'qa_report_title'   => ['ar'=>'أرسل بلاغاً','fr'=>'Envoyer un signalement','en'=>'Send a Report'],
+    'qa_report_desc'    => ['ar'=>'أبلغ عن تسرب، انسداد أو انقطاع مياه في حيّك بسرعة وسهولة.','fr'=>'Signalez une fuite, un bouchon ou une coupure d\'eau dans votre quartier rapidement.','en'=>'Report a leak, blockage or water cut in your neighborhood quickly and easily.'],
+    'qa_track_title'    => ['ar'=>'تابع بلاغك','fr'=>'Suivre votre signalement','en'=>'Track Your Report'],
+    'qa_track_desc'     => ['ar'=>'اطّلع على حالة بلاغك ومراحل معالجته من قبل الفرق المختصة.','fr'=>'Consultez le statut de votre signalement et les étapes de traitement.','en'=>'Check the status of your report and the processing stages by the specialized teams.'],
+    'qa_notif_title'    => ['ar'=>'الإشعارات','fr'=>'Notifications','en'=>'Notifications'],
+    'qa_notif_desc'     => ['ar'=>'احصل على تنبيهات فورية عند انقطاع المياه أو بدء أشغال الصيانة في حيّك.','fr'=>'Recevez des alertes immédiates lors des coupures d\'eau ou du début des travaux.','en'=>'Get instant alerts when water is cut or maintenance work begins in your area.'],
+
+    // -------- HOW IT WORKS --------
+    'how_badge'         => ['ar'=>'كيف يعمل','fr'=>'Comment ça marche','en'=>'How It Works'],
+    'how_title'         => ['ar'=>'أربع خطوات بسيطة','fr'=>'Quatre étapes simples','en'=>'Four Simple Steps'],
+    'step1_title'       => ['ar'=>'سجّل أو سجّل دخولك','fr'=>'Créez votre compte','en'=>'Create your account'],
+    'step1_desc'        => ['ar'=>'أنشئ حسابك برقم هاتفك في أقل من دقيقة.','fr'=>'Créez votre compte avec votre numéro de téléphone en moins d\'une minute.','en'=>'Create your account with your phone number in less than a minute.'],
+    'step2_title'       => ['ar'=>'أرسل بلاغك','fr'=>'Envoyez votre signalement','en'=>'Send your report'],
+    'step2_desc'        => ['ar'=>'صِف المشكلة وحدد موقعها وأرفق صورة إن أمكن.','fr'=>'Décrivez le problème, localisez-le et joignez une photo si possible.','en'=>'Describe the problem, locate it and attach a photo if possible.'],
+    'step3_title'       => ['ar'=>'تتبّع الحالة','fr'=>'Suivez l\'état','en'=>'Track the status'],
+    'step3_desc'        => ['ar'=>'ستتلقى إشعارات بكل تغيير في حالة بلاغك.','fr'=>'Vous recevrez des notifications à chaque changement du statut de votre signalement.','en'=>'You will receive notifications with every change in the status of your report.'],
+    'step4_title'       => ['ar'=>'قيّم الخدمة','fr'=>'Évaluez le service','en'=>'Rate the service'],
+    'step4_desc'        => ['ar'=>'بعد الحل، قيّم جودة التدخل لتحسين الخدمة.','fr'=>'Après résolution, évaluez la qualité de l\'intervention pour améliorer le service.','en'=>'After resolution, rate the quality of the intervention to improve the service.'],
+
+    // -------- SERVICES --------
+    'srv_badge'         => ['ar'=>'خدماتنا','fr'=>'Nos services','en'=>'Our Services'],
+    'srv_title'         => ['ar'=>'كل ما تحتاجه في مكان واحد','fr'=>'Tout ce dont vous avez besoin en un seul endroit','en'=>'Everything you need in one place'],
+    'srv1_title'        => ['ar'=>'إدارة البلاغات','fr'=>'Gestion des signalements','en'=>'Report Management'],
+    'srv1_desc'         => ['ar'=>'نظام متكامل لاستقبال ومعالجة وتتبع جميع بلاغات المياه والصرف الصحي.','fr'=>'Système intégré pour recevoir, traiter et suivre tous les signalements d\'eau et d\'assainissement.','en'=>'Integrated system for receiving, processing and tracking all water and sanitation reports.'],
+    'srv2_title'        => ['ar'=>'التحليل الذكي','fr'=>'Analyse intelligente','en'=>'Smart Analysis'],
+    'srv2_desc'         => ['ar'=>'رسوم بيانية تفاعلية وتحليلات متقدمة لفهم المشاكل المتكررة وتوقع الأزمات.','fr'=>'Graphiques interactifs et analyses avancées pour comprendre les problèmes récurrents.','en'=>'Interactive charts and advanced analytics to understand recurring problems and predict crises.'],
+    'srv3_title'        => ['ar'=>'إشعارات آنية','fr'=>'Notifications en temps réel','en'=>'Real-time Notifications'],
+    'srv3_desc'         => ['ar'=>'إشعارات فورية بالانقطاعات والصيانة لكل حي على حدة.','fr'=>'Notifications immédiates des coupures et de la maintenance par quartier.','en'=>'Instant notifications of outages and maintenance for each neighborhood.'],
+    'srv4_title'        => ['ar'=>'إدارة الموظفين','fr'=>'Gestion du personnel','en'=>'Staff Management'],
+    'srv4_desc'         => ['ar'=>'لوحة إدارة متكاملة للمديرين لمتابعة أداء الفرق والإحصاءات.','fr'=>'Tableau de bord complet pour les managers pour suivre les performances des équipes.','en'=>'Complete management dashboard for managers to track team performance and statistics.'],
+    'srv5_title'        => ['ar'=>'جودة المياه','fr'=>'Qualité de l\'eau','en'=>'Water Quality'],
+    'srv5_desc'         => ['ar'=>'مؤشرات جودة المياه والمعطيات التقنية من كل حي.','fr'=>'Indicateurs de qualité de l\'eau et données techniques de chaque quartier.','en'=>'Water quality indicators and technical data from each neighborhood.'],
+    'srv6_title'        => ['ar'=>'تقييم الاستدامة','fr'=>'Évaluation de la durabilité','en'=>'Sustainability Assessment'],
+    'srv6_desc'         => ['ar'=>'تقييم شامل لمستوى الاستدامة في كل حي بناءً على نسبة الحل والاستجابة.','fr'=>'Évaluation complète du niveau de durabilité de chaque quartier.','en'=>'Comprehensive assessment of the sustainability level in each neighborhood.'],
+
+    // -------- ABOUT --------
+    'about_badge'       => ['ar'=>'حول المنصة','fr'=>'À propos','en'=>'About'],
+    'about_title'       => ['ar'=>'نحو إدارة مائية رقمية وشفافة','fr'=>'Vers une gestion de l\'eau numérique et transparente','en'=>'Towards Digital & Transparent Water Management'],
+    'about_desc'        => ['ar'=>'AquaSense DZ منصة جزائرية متخصصة في رقمنة إدارة الموارد المائية على المستوى البلدي. نهدف إلى تقريب المواطن من الإدارة وتحسين جودة الخدمات المائية.','fr'=>'AquaSense DZ est une plateforme algérienne spécialisée dans la numérisation de la gestion des ressources en eau au niveau municipal. Notre objectif est de rapprocher le citoyen de l\'administration et d\'améliorer la qualité des services d\'eau.','en'=>'AquaSense DZ is an Algerian platform specialized in digitalizing water resource management at the municipal level. We aim to bring citizens closer to the administration and improve the quality of water services.'],
+    'stat_users'        => ['ar'=>'مستخدم نشط','fr'=>'utilisateurs actifs','en'=>'active users'],
+    'stat_reports'      => ['ar'=>'بلاغ معالج','fr'=>'signalements traités','en'=>'reports processed'],
+    'stat_neighborhoods'=> ['ar'=>'حي مغطى','fr'=>'quartiers couverts','en'=>'covered neighborhoods'],
+    'stat_resolution'   => ['ar'=>'معدل الحل','fr'=>'taux de résolution','en'=>'resolution rate'],
+
+    // -------- CONTACT --------
+    'contact_badge'     => ['ar'=>'تواصل معنا','fr'=>'Contactez-nous','en'=>'Contact Us'],
+    'contact_title'     => ['ar'=>'نحن هنا لمساعدتك','fr'=>'Nous sommes là pour vous aider','en'=>'We Are Here to Help You'],
+    'contact_email_lbl' => ['ar'=>'البريد الإلكتروني','fr'=>'E-mail','en'=>'Email'],
+    'contact_phone_lbl' => ['ar'=>'رقم الهاتف','fr'=>'Téléphone','en'=>'Phone'],
+    'contact_addr_lbl'  => ['ar'=>'العنوان','fr'=>'Adresse','en'=>'Address'],
+    'contact_addr_val'  => ['ar'=>'بسكرة، الجزائر','fr'=>'Biskra, Algérie','en'=>'Biskra, Algeria'],
+    'contact_form_name' => ['ar'=>'الاسم الكامل','fr'=>'Nom complet','en'=>'Full Name'],
+    'contact_form_email'=> ['ar'=>'البريد الإلكتروني','fr'=>'E-mail','en'=>'Email'],
+    'contact_form_msg'  => ['ar'=>'رسالتك','fr'=>'Votre message','en'=>'Your message'],
+    'contact_form_send' => ['ar'=>'إرسال الرسالة','fr'=>'Envoyer le message','en'=>'Send Message'],
+
+    // -------- AUTH --------
+    'login_title'       => ['ar'=>'تسجيل الدخول','fr'=>'Connexion','en'=>'Login'],
+    'login_subtitle'    => ['ar'=>'اختر دورك للمتابعة','fr'=>'Choisissez votre rôle pour continuer','en'=>'Choose your role to continue'],
+    'role_citizen'      => ['ar'=>'مواطن','fr'=>'Citoyen','en'=>'Citizen'],
+    'role_employee'     => ['ar'=>'موظف','fr'=>'Agent','en'=>'Employee'],
+    'role_director'     => ['ar'=>'مدير','fr'=>'Directeur','en'=>'Director'],
+    'role_admin'        => ['ar'=>'أدمن','fr'=>'Administrateur','en'=>'Admin'],
+    'role_analyst'      => ['ar'=>'محلل','fr'=>'Analyste','en'=>'Analyst'],
+    'lbl_phone'         => ['ar'=>'رقم الهاتف','fr'=>'Numéro de téléphone','en'=>'Phone Number'],
+    'lbl_email'         => ['ar'=>'البريد الإلكتروني','fr'=>'E-mail','en'=>'Email'],
+    'lbl_password'      => ['ar'=>'كلمة المرور','fr'=>'Mot de passe','en'=>'Password'],
+    'lbl_full_name'     => ['ar'=>'الاسم الكامل','fr'=>'Nom complet','en'=>'Full Name'],
+    'lbl_neighborhood'  => ['ar'=>'الحي','fr'=>'Quartier','en'=>'Neighborhood'],
+    'btn_send_otp'      => ['ar'=>'إرسال رمز التحقق','fr'=>'Envoyer le code OTP','en'=>'Send OTP Code'],
+    'btn_verify'        => ['ar'=>'تأكيد','fr'=>'Vérifier','en'=>'Verify'],
+    'otp_sent'          => ['ar'=>'تم إرسال رمز التحقق على رقم','fr'=>'Code OTP envoyé au numéro','en'=>'OTP code sent to number'],
+    'no_account'        => ['ar'=>'لأول مرة؟','fr'=>'Première fois ?','en'=>'First time?'],
+    'create_account'    => ['ar'=>'إنشاء حساب مواطن','fr'=>'Créer un compte citoyen','en'=>'Create Citizen Account'],
+    'register_title'    => ['ar'=>'إنشاء حساب مواطن جديد','fr'=>'Créer un nouveau compte citoyen','en'=>'Create New Citizen Account'],
+    'btn_back'          => ['ar'=>'رجوع','fr'=>'Retour','en'=>'Back'],
+    'coming_soon'       => ['ar'=>'قريباً','fr'=>'Bientôt','en'=>'Coming Soon'],
+
+    // -------- DASHBOARD --------
+    'dash_welcome'      => ['ar'=>'مرحباً','fr'=>'Bienvenue','en'=>'Welcome'],
+    'dash_today'        => ['ar'=>'اليوم:','fr'=>'Aujourd\'hui :','en'=>'Today:'],
+    'menu_home'         => ['ar'=>'الرئيسية','fr'=>'Accueil','en'=>'Home'],
+    'menu_new_report'   => ['ar'=>'إرسال بلاغ','fr'=>'Nouveau signalement','en'=>'New Report'],
+    'menu_my_reports'   => ['ar'=>'بلاغاتي','fr'=>'Mes signalements','en'=>'My Reports'],
+    'menu_notifications'=> ['ar'=>'الإشعارات','fr'=>'Notifications','en'=>'Notifications'],
+    'menu_suggestions'  => ['ar'=>'اقتراحات','fr'=>'Suggestions','en'=>'Suggestions'],
+    'menu_overview'     => ['ar'=>'نظرة عامة','fr'=>'Vue d\'ensemble','en'=>'Overview'],
+    'menu_reports_mgmt' => ['ar'=>'البلاغات','fr'=>'Signalements','en'=>'Reports'],
+    'menu_analysis'     => ['ar'=>'تحليل المشاكل','fr'=>'Analyse des problèmes','en'=>'Problem Analysis'],
+    'menu_neighborhoods'=> ['ar'=>'الأحياء','fr'=>'Quartiers','en'=>'Neighborhoods'],
+    'menu_timeline'     => ['ar'=>'تطور البلدية','fr'=>'Évolution de la commune','en'=>'Municipality Timeline'],
+    'menu_sustain'      => ['ar'=>'تقييم الاستدامة','fr'=>'Durabilité','en'=>'Sustainability'],
+    'menu_staff'        => ['ar'=>'إدارة الموظفين','fr'=>'Gestion du personnel','en'=>'Staff Management'],
+    'menu_add_staff'    => ['ar'=>'إضافة موظف','fr'=>'Ajouter un agent','en'=>'Add Staff'],
+    'menu_water_data'   => ['ar'=>'بيانات الحي','fr'=>'Données du quartier','en'=>'Neighborhood Data'],
+    'menu_smart'        => ['ar'=>'التحليل الذكي','fr'=>'Analyse intelligente','en'=>'Smart Analysis'],
+    'menu_forecast'     => ['ar'=>'التوقع المستقبلي','fr'=>'Prévision future','en'=>'Future Forecast'],
+    'menu_logout'       => ['ar'=>'خروج','fr'=>'Déconnexion','en'=>'Logout'],
+
+    // -------- REPORTS --------
+    'status_new'        => ['ar'=>'جديد','fr'=>'Nouveau','en'=>'New'],
+    'status_progress'   => ['ar'=>'قيد المعالجة','fr'=>'En traitement','en'=>'In Progress'],
+    'status_done'       => ['ar'=>'تم الحل','fr'=>'Résolu','en'=>'Resolved'],
+    'status_deferred'   => ['ar'=>'مؤجل','fr'=>'Différé','en'=>'Deferred'],
+    'report_type'       => ['ar'=>'نوع المشكلة','fr'=>'Type de problème','en'=>'Problem Type'],
+    'report_neighborhood'=>['ar'=>'الحي','fr'=>'Quartier','en'=>'Neighborhood'],
+    'report_desc'       => ['ar'=>'وصف المشكلة','fr'=>'Description du problème','en'=>'Problem Description'],
+    'report_photo'      => ['ar'=>'صورة (اختياري)','fr'=>'Photo (optionnelle)','en'=>'Photo (optional)'],
+    'btn_submit'        => ['ar'=>'إرسال البلاغ','fr'=>'Envoyer le signalement','en'=>'Submit Report'],
+    'total_reports'     => ['ar'=>'إجمالي البلاغات','fr'=>'Total des signalements','en'=>'Total Reports'],
+    'resolved'          => ['ar'=>'تم حلها','fr'=>'Résolus','en'=>'Resolved'],
+    'in_progress'       => ['ar'=>'قيد المعالجة','fr'=>'En cours','en'=>'In Progress'],
+    'deferred'          => ['ar'=>'مؤجلة','fr'=>'Différés','en'=>'Deferred'],
+    'resolution_rate'   => ['ar'=>'نسبة الحل','fr'=>'Taux de résolution','en'=>'Resolution Rate'],
+    'rate_service'      => ['ar'=>'قيّم الخدمة','fr'=>'Évaluez le service','en'=>'Rate the Service'],
+    'your_rating'       => ['ar'=>'تقييمك','fr'=>'Votre note','en'=>'Your Rating'],
+    'report_details'    => ['ar'=>'تفاصيل البلاغ','fr'=>'Détails du signalement','en'=>'Report Details'],
+    'update_status'     => ['ar'=>'تحديث الحالة','fr'=>'Mettre à jour le statut','en'=>'Update Status'],
+    'notes'             => ['ar'=>'ملاحظات','fr'=>'Notes','en'=>'Notes'],
+    'date'              => ['ar'=>'التاريخ','fr'=>'Date','en'=>'Date'],
+    'actions'           => ['ar'=>'الإجراءات','fr'=>'Actions','en'=>'Actions'],
+
+    // -------- TOASTS --------
+    'toast_report_sent' => ['ar'=>'تم إرسال بلاغك بنجاح!','fr'=>'Votre signalement a été envoyé avec succès !','en'=>'Your report was sent successfully!'],
+    'toast_login_ok'    => ['ar'=>'تم تسجيل الدخول بنجاح!','fr'=>'Connexion réussie !','en'=>'Login successful!'],
+    'toast_logout_ok'   => ['ar'=>'تم تسجيل الخروج','fr'=>'Déconnexion effectuée','en'=>'Logged out'],
+    'toast_error'       => ['ar'=>'حدث خطأ، حاول مجدداً','fr'=>'Une erreur s\'est produite, réessayez','en'=>'An error occurred, please try again'],
+    'toast_fill_all'    => ['ar'=>'يرجى ملء جميع الحقول','fr'=>'Veuillez remplir tous les champs','en'=>'Please fill all fields'],
+    'toast_invalid_otp' => ['ar'=>'رمز التحقق غير صحيح','fr'=>'Code OTP incorrect','en'=>'Invalid OTP code'],
+    'toast_rated'       => ['ar'=>'شكراً على تقييمك!','fr'=>'Merci pour votre évaluation !','en'=>'Thank you for your rating!'],
+    'toast_updated'     => ['ar'=>'تم التحديث بنجاح!','fr'=>'Mis à jour avec succès !','en'=>'Updated successfully!'],
+    'toast_saved'       => ['ar'=>'تم الحفظ بنجاح!','fr'=>'Sauvegardé avec succès !','en'=>'Saved successfully!'],
+    'toast_deleted'     => ['ar'=>'تم الحذف بنجاح!','fr'=>'Supprimé avec succès !','en'=>'Deleted successfully!'],
+    'toast_suggestion'  => ['ar'=>'شكراً على اقتراحك!','fr'=>'Merci pour votre suggestion !','en'=>'Thank you for your suggestion!'],
+
+    // -------- FOOTER --------
+    'footer_rights'     => ['ar'=>'جميع الحقوق محفوظة','fr'=>'Tous droits réservés','en'=>'All rights reserved'],
+    'footer_links'      => ['ar'=>'روابط سريعة','fr'=>'Liens rapides','en'=>'Quick Links'],
+    'footer_services'   => ['ar'=>'الخدمات','fr'=>'Services','en'=>'Services'],
+    'footer_contact'    => ['ar'=>'تواصل','fr'=>'Contact','en'=>'Contact'],
+];
